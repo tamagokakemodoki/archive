@@ -1,0 +1,103 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+.container {
+  width: 100%;
+  display: block;
+}
+
+
+.my-rank {
+  width: 30%;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+
+
+.rank-list {
+  width: 68%;
+  display: inline-block;
+  vertical-align: top;
+  margin-left: 2%;
+}
+
+
+.box {
+  background: #222;
+  padding: 15px;
+  border: 2px solid #444;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+
+.rank-number {
+  font-size: 40px;
+  font-weight: bold;
+  color: #ffd700;
+  margin: 10px 0;
+}
+
+
+.rank-item {
+  background: #333;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 5px;
+  border: 1px solid #555;
+}
+
+
+.rank {
+  width: 50px;
+  display: inline-block;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.name {
+  width: 150px;
+  display: inline-block;
+}
+
+.score {
+  float: right;
+  font-weight: bold;
+}
+
+.rank-item.top1 {
+  background: #8a0000;
+  border: 2px solid #ffcc00;
+  color: #fff;
+}
+
+.rank-item.top2 {
+  background: #003b8a;
+  border: 2px solid #c0c0c0;
+  color: #fff;
+}
+
+.rank-item.top3 {
+  background: #5a3a00;
+  border: 2px solid #cd7f32;
+  color: #fff;
+}
+
+
+.rank-item.top1 .rank,
+.rank-item.top2 .rank,
+.rank-item.top3 .rank {
+  font-size: 20px;
+  font-weight: bold;
+}
